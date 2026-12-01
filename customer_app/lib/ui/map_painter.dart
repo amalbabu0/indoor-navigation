@@ -100,7 +100,7 @@ class MapPainter extends CustomPainter {
           ..strokeWidth = 5
           ..strokeCap = StrokeCap.round
           ..strokeJoin = StrokeJoin.round
-          ..color = Colors.indigo.withOpacity(0.85),
+          ..color = Colors.indigo.withValues(alpha: 0.85),
       );
       final end = t.toScreen(r.points.last);
       canvas.drawCircle(end, 8, Paint()..color = Colors.green.shade600);
@@ -116,7 +116,7 @@ class MapPainter extends CustomPainter {
 
     // You are here.
     final me = t.toScreen(position);
-    canvas.drawCircle(me, 16, Paint()..color = Colors.blue.withOpacity(0.18));
+    canvas.drawCircle(me, 16, Paint()..color = Colors.blue.withValues(alpha: 0.18));
     canvas.drawCircle(me, 8, Paint()..color = Colors.white);
     canvas.drawCircle(me, 6, Paint()..color = Colors.blue.shade700);
   }
