@@ -1,0 +1,17 @@
+﻿# Flutter / Dart
+.dart_tool/
+.packages
+build/
+pubspec.lock
+.flutter-plugins
+.flutter-plugins-dependencies
+*.iml
+.idea/
+# Android
+customer_app/android/
+local.properties
+# OS
+Thumbs.db
+.DS_Store
+# Claude Code local settings
+.claude/
