@@ -1,0 +1,56 @@
+{
+  "map": {
+    "id": "demo-supermarket",
+    "name": "Demo Supermarket (placeholder layout)",
+    "beaconUuid": "8f7c2a10-5b3d-4c1e-9a6f-2d4b7e8c1a30",
+    "width": 24,
+    "height": 14,
+    "entrance": { "x": 2, "y": 13.0 },
+    "objects": [
+      { "id": "W-N", "name": "Wall", "kind": "wall", "box": { "x": 0, "y": 0, "w": 24, "h": 0.2 } },
+      { "id": "W-W", "name": "Wall", "kind": "wall", "box": { "x": 0, "y": 0, "w": 0.2, "h": 14 } },
+      { "id": "W-E", "name": "Wall", "kind": "wall", "box": { "x": 23.8, "y": 0, "w": 0.2, "h": 14 } },
+      { "id": "W-S1", "name": "Wall", "kind": "wall", "box": { "x": 0, "y": 13.8, "w": 1, "h": 0.2 } },
+      { "id": "W-S2", "name": "Wall", "kind": "wall", "box": { "x": 3, "y": 13.8, "w": 21, "h": 0.2 } },
+
+      { "id": "A1", "name": "Aisle A, west shelf", "kind": "shelf", "rows": 3, "box": { "x": 4, "y": 2, "w": 8, "h": 0.8 } },
+      { "id": "A2", "name": "Aisle A, east shelf", "kind": "shelf", "rows": 3, "box": { "x": 13, "y": 2, "w": 8, "h": 0.8 } },
+      { "id": "B1", "name": "Aisle B, west shelf", "kind": "shelf", "rows": 3, "box": { "x": 4, "y": 5, "w": 8, "h": 0.8 } },
+      { "id": "B2", "name": "Aisle B, east shelf", "kind": "shelf", "rows": 3, "box": { "x": 13, "y": 5, "w": 8, "h": 0.8 } },
+      { "id": "C1", "name": "Aisle C, west shelf", "kind": "shelf", "rows": 3, "box": { "x": 4, "y": 8, "w": 8, "h": 0.8 } },
+      { "id": "C2", "name": "Aisle C, east shelf", "kind": "shelf", "rows": 3, "box": { "x": 13, "y": 8, "w": 8, "h": 0.8 } },
+
+      { "id": "K1", "name": "Checkout 1", "kind": "counter", "box": { "x": 6, "y": 11.2, "w": 4, "h": 0.8 } },
+      { "id": "K2", "name": "Checkout 2", "kind": "counter", "box": { "x": 14, "y": 11.2, "w": 4, "h": 0.8 } }
+    ],
+    "beacons": [
+      { "major": 1, "minor": 1, "position": { "x": 1, "y": 1 }, "txPower": -59 },
+      { "major": 1, "minor": 2, "position": { "x": 12.5, "y": 1 }, "txPower": -59 },
+      { "major": 1, "minor": 3, "position": { "x": 23, "y": 1 }, "txPower": -59 },
+      { "major": 1, "minor": 4, "position": { "x": 1, "y": 7 }, "txPower": -59 },
+      { "major": 1, "minor": 5, "position": { "x": 12.5, "y": 4 }, "txPower": -59 },
+      { "major": 1, "minor": 6, "position": { "x": 23, "y": 7 }, "txPower": -59 },
+      { "major": 1, "minor": 7, "position": { "x": 12.5, "y": 10 }, "txPower": -59 },
+      { "major": 1, "minor": 8, "position": { "x": 1, "y": 12.8 }, "txPower": -59 },
+      { "major": 1, "minor": 9, "position": { "x": 23, "y": 12.8 }, "txPower": -59 }
+    ]
+  },
+  "products": [
+    { "id": "p01", "name": "Sugar", "brand": "ABC", "size": "1 kg", "quantity": 24, "shelfId": "A1", "row": 2, "category": "staples", "price": 48 },
+    { "id": "p02", "name": "Sugar", "brand": "ABC", "size": "5 kg", "quantity": 9, "shelfId": "A1", "row": 3, "category": "staples", "price": 230 },
+    { "id": "p03", "name": "Sugar", "brand": "XYZ", "size": "1 kg", "quantity": 0, "shelfId": "A1", "row": 2, "category": "staples", "price": 46 },
+    { "id": "p04", "name": "Sugar", "brand": "XYZ", "size": "5 kg", "quantity": 6, "shelfId": "A1", "row": 3, "category": "staples", "price": 225 },
+    { "id": "p05", "name": "Basmati Rice", "brand": "FreshMill", "size": "5 kg", "quantity": 14, "shelfId": "A2", "row": 3, "category": "staples", "price": 520 },
+    { "id": "p06", "name": "Toor Dal", "brand": "FreshMill", "size": "1 kg", "quantity": 18, "shelfId": "A2", "row": 2, "category": "staples", "price": 165, "synonyms": ["lentils", "paruppu"] },
+    { "id": "p07", "name": "Iodised Salt", "brand": "ABC", "size": "1 kg", "quantity": 30, "shelfId": "A2", "row": 1, "category": "staples", "price": 24 },
+    { "id": "p08", "name": "Sunflower Oil", "brand": "XYZ", "size": "1 L", "quantity": 12, "shelfId": "B1", "row": 2, "category": "oil", "price": 135 },
+    { "id": "p09", "name": "Tea Powder", "brand": "ABC", "size": "250 g", "quantity": 20, "shelfId": "B1", "row": 1, "category": "beverages", "price": 110, "synonyms": ["chai"] },
+    { "id": "p10", "name": "Instant Coffee", "brand": "XYZ", "size": "100 g", "quantity": 7, "shelfId": "B1", "row": 1, "category": "beverages", "price": 210 },
+    { "id": "p11", "name": "Glucose Biscuits", "brand": "ABC", "size": "800 g", "quantity": 40, "shelfId": "B2", "row": 2, "category": "snacks", "price": 60 },
+    { "id": "p12", "name": "Detergent Powder", "brand": "XYZ", "size": "1 kg", "quantity": 15, "shelfId": "C1", "row": 3, "category": "household", "price": 130 },
+    { "id": "p13", "name": "Bath Soap", "brand": "ABC", "size": "4 pack", "quantity": 22, "shelfId": "C1", "row": 1, "category": "personal care", "price": 140 },
+    { "id": "p14", "name": "Toothpaste", "brand": "FreshMill", "size": "150 g", "quantity": 0, "shelfId": "C1", "row": 2, "category": "personal care", "price": 95 },
+    { "id": "p15", "name": "Toned Milk", "brand": "FreshMill", "size": "1 L", "quantity": 26, "shelfId": "C2", "row": 2, "category": "dairy", "price": 56, "synonyms": ["paal"] },
+    { "id": "p16", "name": "Curd", "brand": "FreshMill", "size": "500 g", "quantity": 11, "shelfId": "C2", "row": 1, "category": "dairy", "price": 40 }
+  ]
+}
