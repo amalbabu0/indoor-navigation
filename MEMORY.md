@@ -1,7 +1,8 @@
 # MEMORY.md: Indoor Navigation Project (running log)
 
 > Purpose: lets any AI model or person pick up this project with full context.
-> Status: **PLANNING ONLY. Do not start building until the user says "start building."**
+> Status: **BUILDING STARTED (turn 8).** The user said "start building the mobile app." See section 9 for build progress.
+> Repo: https://github.com/amalbabu0/indoor-navigation (public). The user wants every step committed with a clear message and pushed.
 > Last updated: 2026-12-02
 
 ---
@@ -176,6 +177,18 @@ Rough beacon density: one ESP32 every 4-6 m, with extras at corners and aisle en
 **Turn 6, user:** Asked whether a Dart API can be hosted free, and for commercial beacons in Chennai and ESP boards on Robu.in and Robotrace. **Assistant:** searched and answered (see section 5d). Robotrace could not be found.
 
 **Turn 7, user:** The 35 MB worst-case map is fine. The map auto-downloads. Product images come from Cloudflare R2 with its CDN. Stock sync is online only. **Assistant:** recorded in section 5d.
+
+## 9. Build progress (turn 8 onward)
+- **User instructions:** start building the mobile app (the customer app first). The user will get ESP32 boards and set them up. Create a **public GitHub repo under account `amalbabu0`** and **commit and push after every step with clear messages**.
+- **Toolchain:** Flutter, Dart and the Android SDK are **not installed** on the user's PC (Windows 11). The user chose to install them. Until then nothing has been compiled or tested.
+- **Repo layout:**
+  - `packages/nav_core`: Dart logic (geometry, store map, product, A* pathfinding, directions, BLE positioning, fuzzy search) plus tests.
+  - `customer_app`: Flutter customer app (map painter, search, live BLE scanner, navigation panel, simulation mode by tapping the map).
+  - `customer_app/assets/stores/demo_store.json`: placeholder 24 m x 14 m supermarket with 9 beacons and 16 products. To be replaced by the user's apartment plan.
+  - `firmware/esp32_beacon`: Arduino sketch, ESP32 as iBeacon (set `BEACON_MINOR` per board).
+  - `setup.ps1`: generates the Android project, adds Bluetooth permissions, runs `flutter pub get` and `dart test`.
+- **Design choices made while building:** beacons use the iBeacon format with a store-wide UUID, major = store, minor = beacon number. The phone converts RSSI to distance (path-loss exponent 2.5, tune later) and solves the position by weighted least squares. The blue dot is snapped onto the walkable grid. The map objects are axis-aligned boxes in metres (y grows down).
+- **Next steps:** (1) user installs Flutter and Android Studio, runs `setup.ps1`, we fix compile errors; (2) user flashes ESP32s and places them; (3) replace the demo store with the apartment plan (drone photo to map draft, then a walking survey); (4) calibrate `txPower` and the path-loss exponent per beacon; (5) staff/owner app, Dart API and Aiven database, QR map download.
 
 ---
 *Update this file after every significant decision. Keep section 2 (decisions) and section 3 (parked) current.*
