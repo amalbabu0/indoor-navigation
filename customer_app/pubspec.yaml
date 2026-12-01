@@ -1,0 +1,25 @@
+name: customer_app
+description: Indoor navigation customer app. Search a product, get a route, follow the blue dot.
+publish_to: none
+version: 0.1.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  nav_core:
+    path: ../packages/nav_core
+  flutter_blue_plus: ^1.32.0
+  permission_handler: ^11.3.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/stores/
